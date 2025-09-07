@@ -17,6 +17,10 @@ import matplotlib.pyplot as plt
 # Import datasets, classifiers and performance metrics
 from sklearn import datasets, metrics, svm
 from sklearn.model_selection import train_test_split
+# Optimal hyperparameters
+optimal_dev_size = 0.2
+optimal_gamma = 0.001
+optimal_C = 10
 
 ###############################################################################
 # Digits dataset
